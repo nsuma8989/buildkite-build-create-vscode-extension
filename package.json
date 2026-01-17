@@ -21,8 +21,8 @@
         "title": "Create Buildkite Build"
       },
       {
-      "command": "buildkiteBuildTreeView.refresh",
-      "title": "Refresh Buildkite Tree"
+        "command": "buildkiteBuildTreeView.refresh",
+        "title": "Refresh Buildkite Tree"
       }
     ],
     "views": {
@@ -32,7 +32,7 @@
           "name": "Buildkite Builds"
         }
       ]
-   }
+    }
   },
   "scripts": {
     "vscode:prepublish": "npm run compile",
@@ -46,6 +46,7 @@
   "devDependencies": {
     "@types/mocha": "^10.0.10",
     "@types/node": "22.x",
+    "@types/node-fetch": "^2.6.13",
     "@types/vscode": "^1.108.1",
     "@vscode/test-cli": "^0.0.12",
     "@vscode/test-electron": "^2.5.2",
